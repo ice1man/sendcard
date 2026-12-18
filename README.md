@@ -12,6 +12,33 @@ The official Flutter app doesn't suit a 320×170, keyboard-only, 512 MB device. 
 program built on M5Stack's [CardputerZero Template](https://github.com/CardputerZero/Template), which provides
 LVGL 9.5, fbdev output and evdev input. It installs into the APPLaunch home screen as a `.deb` package.
 
+## Install
+
+> [!IMPORTANT]
+> sendCard is distributed through the **ICLX apt repository** at https://apt.icecubelabs.xyz/, and
+> **you need that repository set up on the CardputerZero to install it.** The package depends on
+> `iclx-archive-keyring`, which only that repository provides. Without it, apt refuses to install
+> sendCard, even from a `.deb` you built yourself.
+
+On the CardputerZero (Debian 13 trixie), set up the repository once:
+
+```sh
+sudo curl -fsSLo /usr/share/keyrings/iclx-archive-keyring.gpg https://apt.icecubelabs.xyz/iclx-archive-keyring.gpg
+gpg --show-keys /usr/share/keyrings/iclx-archive-keyring.gpg   # must show F46D BCC4 C6F9 98CC AD48  55B8 07F1 F103 2119 CCCD
+printf 'Types: deb\nURIs: https://apt.icecubelabs.xyz/\nSuites: trixie\nComponents: main\nSigned-By: /usr/share/keyrings/iclx-archive-keyring.gpg\nArchitectures: amd64 arm64 riscv64\n' \
+  | sudo tee /etc/apt/sources.list.d/iclx.sources
+sudo apt update
+sudo apt install iclx-archive-keyring
+```
+
+The full instructions are on https://apt.icecubelabs.xyz/. Then install sendCard:
+
+```sh
+sudo apt install --no-install-recommends sendcard
+```
+
+It appears in the CardputerZero launcher as **sendCard**. Updates come with `sudo apt upgrade`.
+
 ## Features
 
 - Discovery uses UDP multicast on `224.0.0.167:53317`. It announces itself, answers other devices over
@@ -81,14 +108,14 @@ If the official LocalSend app runs on the same PC, start sendCard on another TCP
 ```sh
 sudo apt install crossbuild-essential-arm64
 cmake --workflow --preset cp0-cross-package          # downloads the BSP sysroot on first run
-# -> dist/sendCard_0.1.0_rev1_arm64.deb
+# -> dist/sendCard_<version>_rev1_arm64.deb
 REMOTE_USER=<user> REMOTE_HOST=<device-ip> ./deploy.sh # optional: build and scp
 ```
 
-On the device, run:
+On the device, with the ICLX repository set up (see [Install](#install)), run:
 
 ```sh
-sudo apt install --no-install-recommends ./sendCard_0.1.0_rev1_arm64.deb
+sudo apt install --no-install-recommends ./sendCard_<version>_rev1_arm64.deb
 ```
 
 The package installs these files:

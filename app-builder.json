@@ -1,13 +1,14 @@
 {
   "app_name": "sendCard",
   "package_name": "sendcard",
-  "version": "0.1.0",
+  "bin_name": "sendcard",
+  "version": "0.1.1",
   "description": "LocalSend-compatible file and text sharing for CardputerZero",
   "store": {
     "summary": "Send and receive files and messages with the LocalSend apps on your phone and PC",
     "description": "sendCard implements the open LocalSend v2 protocol natively on the CardputerZero. It shows up in the official LocalSend apps (Android, iOS, Windows, macOS, Linux) on the same Wi-Fi, receives files to a folder of your choice and sends files, whole folders or text messages back. Transfers are encrypted with HTTPS and peers are pinned by certificate fingerprint.",
     "categories": [
-      "TODO: pick 1-2 real categories from docs/APP_BUILDER_JSON.md"
+      "System Tools"
     ],
     "screenshots": [
       "screenshot/home.png",
@@ -17,10 +18,10 @@
     ],
     "icon": "assets/images/sendcard.png",
     "license": "MIT",
-    "source_repo": "TODO: your repository URL",
+    "source_repo": "https://github.com/ice1man/sendcard",
     "author": {
-      "github": "TODO-your-github-login",
-      "display_name": "TODO: Your Name"
+      "github": "ice1man",
+      "display_name": "Ice Cube Labs"
     },
     "share_code": "TODO",
     "permissions": {

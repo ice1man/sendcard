@@ -8,6 +8,13 @@ cmake_minimum_required(VERSION 3.31)
 
 project(sendcard VERSION 0.1.1 LANGUAGES C CXX)
 
+# app-builder.json (the store manifest) must carry the same version.
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/app-builder.json" SENDCARD_MANIFEST)
+string(JSON SENDCARD_MANIFEST_VERSION GET "${SENDCARD_MANIFEST}" version)
+if(NOT SENDCARD_MANIFEST_VERSION STREQUAL PROJECT_VERSION)
+    message(FATAL_ERROR "app-builder.json version ${SENDCARD_MANIFEST_VERSION} != project version ${PROJECT_VERSION}: update both")
+endif()
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)

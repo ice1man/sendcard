@@ -112,6 +112,14 @@ cmake --workflow --preset cp0-cross-package          # downloads the BSP sysroot
 REMOTE_USER=<user> REMOTE_HOST=<device-ip> ./deploy.sh # optional: build and scp
 ```
 
+That package is for the ICLX apt repository. The CardputerZero store installs `.deb` files without
+that repository, so its build leaves out the `iclx-archive-keyring` dependency:
+
+```sh
+cmake --workflow --preset cp0-cross-store-package    # -> dist/sendCard_<version>_store1_arm64.deb
+czdev publish --deb dist/sendCard_<version>_store1_arm64.deb   # from github.com/CardputerZero/AppBuilder
+```
+
 On the device, with the ICLX repository set up (see [Install](#install)), run:
 
 ```sh

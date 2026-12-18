@@ -6,7 +6,7 @@
   "description": "LocalSend-compatible file and text sharing for CardputerZero",
   "store": {
     "summary": "Send and receive files and messages with the LocalSend apps on your phone and PC",
-    "description": "sendCard implements the open LocalSend v2 protocol natively on the CardputerZero. It shows up in the official LocalSend apps (Android, iOS, Windows, macOS, Linux) on the same Wi-Fi, receives files to a folder of your choice and sends files, whole folders or text messages back. Transfers are encrypted with HTTPS and peers are pinned by certificate fingerprint.",
+    "description": "sendCard is an unofficial LocalSend client for the CardputerZero. It speaks the open LocalSend protocol, so it works with the free LocalSend app on Android, iOS, Windows, macOS and Linux. No cloud, no account: files go straight over your Wi-Fi, encrypted with HTTPS.\n\nRECEIVE\nOpen sendCard and it shows up in LocalSend on your phone or computer. Each request shows who is sending and what; accept or decline, or turn on auto-accept. Files and folders are saved to ~/Downloads/LocalSend (changeable in Settings) with live progress and speed. Text messages appear on screen and stay in History.\n\nSEND\nPick files or whole folders in the file browser, or type a message, then choose a nearby device. If your network blocks discovery, press S on the device list to scan the subnet.\n\nKEYS\nArrows: Fn+F/X/Z/C (plain F/X/Z/C on lists)\nEnter: open / confirm\nSpace: mark a file or folder\nS or Tab: continue to device list\nY / N: accept / decline\nEsc: back, or cancel a transfer\nFn+1: help for the current screen\nHold Esc on the home screen: exit\n\nLocalSend is a trademark of its authors; sendCard is an independent implementation of their open protocol. MIT licensed.",
     "categories": [
       "System Tools"
     ],
@@ -14,7 +14,8 @@
       "screenshot/home.png",
       "screenshot/incoming.png",
       "screenshot/transfer.png",
-      "screenshot/send-to.png"
+      "screenshot/send-to.png",
+      "screenshot/message.png"
     ],
     "icon": "assets/images/sendcard.png",
     "license": "MIT",
@@ -23,7 +24,7 @@
       "github": "ice1man",
       "display_name": "Ice Cube Labs"
     },
-    "share_code": "TODO",
+    "share_code": "SEND",
     "permissions": {
       "camera": false,
       "microphone": false,

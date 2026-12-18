@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-FileCopyrightText: 2026 Ice Cube Labs
+//
+// SPDX-License-Identifier: Apache-2.0
 //
 // Headless LocalSend peer built on the same core as the CardputerZero app.
 // Useful to test the protocol on a desktop or over SSH on the device.

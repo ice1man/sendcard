@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-FileCopyrightText: 2026 Ice Cube Labs
+//
+// SPDX-License-Identifier: Apache-2.0
 //
 // sendCard pages. Every page is keyboard driven; see help_rows() for keys.
 

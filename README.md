@@ -156,5 +156,11 @@ Received files go to `~/Downloads/LocalSend` by default. You can change the fold
 
 ## License
 
-MIT. Based on the CardputerZero Template, © M5Stack, MIT. LocalSend is a trademark of its authors.
-sendCard is an independent implementation of their open protocol.
+Copyright 2026 Ice Cube Labs. Licensed under the [Apache License 2.0](LICENSE).
+
+sendCard is based on M5Stack's [CardputerZero Template](https://github.com/CardputerZero/Template),
+which is MIT-licensed ([its license](LICENSES/MIT-CardputerZero-Template.txt)). Files that came from
+the Template keep their MIT headers. See [NOTICE](NOTICE) for third-party components.
+
+LocalSend is a trademark of its authors. sendCard is an independent implementation of their open
+protocol.

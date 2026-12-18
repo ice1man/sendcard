@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-FileCopyrightText: 2026 Ice Cube Labs
+//
+// SPDX-License-Identifier: Apache-2.0
 //
 // Keyboard driven list: one highlighted row, scrolls to keep it visible.
 

@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-FileCopyrightText: 2026 Ice Cube Labs
+//
+// SPDX-License-Identifier: Apache-2.0
 //
 // TLS identity: a persistent self-signed certificate. As in the official
 // LocalSend apps, the device fingerprint is the SHA-256 of the certificate DER

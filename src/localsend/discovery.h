@@ -1,4 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-FileCopyrightText: 2026 Ice Cube Labs
+//
+// SPDX-License-Identifier: Apache-2.0
 //
 // LocalSend multicast discovery (UDP 224.0.0.167:53317) plus an HTTP
 // /register sweep of the local /24 for networks that drop multicast.

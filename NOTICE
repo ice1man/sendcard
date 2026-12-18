@@ -1,0 +1,17 @@
+sendCard
+Copyright 2026 Ice Cube Labs
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It is based on the CardputerZero Template (https://github.com/CardputerZero/Template),
+Copyright (c) 2026 M5Stack CardputerZero Community, licensed under the MIT License
+(see LICENSES/MIT-CardputerZero-Template.txt). Files that came from the Template keep
+their MIT license headers.
+
+Third-party components:
+- LVGL (MIT), cpp-httplib (MIT), nlohmann/json (MIT) and fmt (MIT)
+- OpenSSL 3 (Apache-2.0), linked dynamically from the system
+- Phosphor icon font (MIT) and Kenney keyboard fonts (CC0), see assets/fonts/LICENSE.txt
+
+LocalSend is a trademark of its authors. sendCard is an independent implementation of the
+open LocalSend protocol (https://github.com/localsend/protocol) and contains no LocalSend code.

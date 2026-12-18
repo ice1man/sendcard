@@ -14,6 +14,8 @@ concurrency:
 jobs:
   format:
     name: format (changed lines)
+    # Compares against the PR's base branch, which manual runs don't have.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
